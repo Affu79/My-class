@@ -9,3 +9,16 @@
   <a href="https://aistudio.google.com/apps">Start building</a>
 
 </div>
+
+## Development
+
+The repository includes an Alloy-compatible Docker Compose environment that
+serves the static frontend on port 3000.
+
+```sh
+docker compose -f docker-compose.alloy.yaml up
+```
+
+Open `http://localhost:3000` when running the Compose stack directly. Alloy
+uses `.alloy/environment.json` to expose the same frontend through its preview
+proxy.
